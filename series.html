@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TV Shows - CineVerse</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cine<span>Verse</span></a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="series.html" class="nav-link active">TV Shows</a>
+                <a href="pricing.html" class="nav-link">Pricing & FAQ</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="Notifications"><i class="fas fa-bell"></i></button>
+                <div class="profile">
+                    <img src="https://picsum.photos/seed/movie111/800/1000" alt="User Profile" class="avatar">
+                </div>
+                <button class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-search" id="close-search"><i class="fas fa-times"></i></button>
+        <div class="search-container">
+            <input type="text" placeholder="Search for TV shows..." class="search-input">
+            <button class="search-submit"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <header class="page-header series-bg">
+            <div class="container">
+                <h1>TV Shows</h1>
+                <p>Binge-worthy series, gripping dramas, and hilarious sitcoms await.</p>
+            </div>
+        </header>
+
+        <!-- Top TV Series Carousel -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Top TV Series</h2>
+                </div>
+                
+                <div class="series-carousel">
+                    <!-- Series Card -->
+                    <div class="series-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie211/800/1000" alt="Mystery House" loading="lazy">
+                        <div class="series-info">
+                            <h3>Mystery House</h3>
+                            <div class="series-stats">
+                                <span><i class="fas fa-tv"></i> 4 Seasons</span>
+                                <span>32 Episodes</span>
+                            </div>
+                            <button class="btn btn-primary w-100"><i class="fas fa-play"></i> Watch</button>
+                        </div>
+                    </div>
+                    <div class="series-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie311/800/1000" alt="Cosmic Journeys" loading="lazy">
+                        <div class="series-info">
+                            <h3>Cosmic Journeys</h3>
+                            <div class="series-stats">
+                                <span><i class="fas fa-tv"></i> 2 Seasons</span>
+                                <span>18 Episodes</span>
+                            </div>
+                            <button class="btn btn-primary w-100"><i class="fas fa-play"></i> Watch</button>
+                        </div>
+                    </div>
+                    <div class="series-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie411/800/1000" alt="The Crown's Fall" loading="lazy">
+                        <div class="series-info">
+                            <h3>The Crown's Fall</h3>
+                            <div class="series-stats">
+                                <span><i class="fas fa-tv"></i> 6 Seasons</span>
+                                <span>60 Episodes</span>
+                            </div>
+                            <button class="btn btn-primary w-100"><i class="fas fa-play"></i> Watch</button>
+                        </div>
+                    </div>
+                    <div class="series-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie511/800/1000" alt="City of Shadows" loading="lazy">
+                        <div class="series-info">
+                            <h3>City of Shadows</h3>
+                            <div class="series-stats">
+                                <span><i class="fas fa-tv"></i> 1 Season</span>
+                                <span>8 Episodes</span>
+                            </div>
+                            <button class="btn btn-primary w-100"><i class="fas fa-play"></i> Watch</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular TV Shows Grid -->
+        <section class="section bg-dark">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Now</h2>
+                    <div class="filter-ui">
+                        <button class="filter-btn active">All</button>
+                        <button class="filter-btn">Drama</button>
+                        <button class="filter-btn">Comedy</button>
+                        <button class="filter-btn">Sci-Fi</button>
+                    </div>
+                </div>
+                
+                <div class="movie-grid">
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie611/800/1000" alt="Neon Nights" loading="lazy">
+                            <div class="quality-badge">4K</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">A thrilling drama set in a cyberpunk metropolis where corporate espionage is the norm.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Neon Nights</h3>
+                            <div class="card-meta">
+                                <span>Sci-Fi</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.7</span>
+                                <span>3 Seasons</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie711/800/1000" alt="Desert Rose" loading="lazy">
+                            <div class="quality-badge">HD</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">Follow the intricate lives of a wealthy family struggling to maintain their empire in the desert.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Desert Rose</h3>
+                            <div class="card-meta">
+                                <span>Drama</span>
+                                <span class="rating"><i class="fas fa-star"></i> 9.1</span>
+                                <span>5 Seasons</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie811/800/1000" alt="The Office Space" loading="lazy">
+                            <div class="quality-badge">4K</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">A hilarious mockumentary capturing the daily lives of office employees.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">The Office Space</h3>
+                            <div class="card-meta">
+                                <span>Comedy</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.9</span>
+                                <span>9 Seasons</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="logo mb-3">Cine<span>Verse</span></a>
+                    <p class="text-secondary mb-4">Your ultimate destination for endless entertainment. Stream movies, TV shows, and exclusive originals in stunning 4K.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="movies.html">Movies</a></li>
+                        <li><a href="series.html">TV Shows</a></li>
+                        <li><a href="pricing.html">Pricing & FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Genres</h3>
+                    <ul>
+                        <li><a href="movies.html">Action & Adventure</a></li>
+                        <li><a href="movies.html">Sci-Fi & Fantasy</a></li>
+                        <li><a href="movies.html">Comedy</a></li>
+                        <li><a href="movies.html">Documentaries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col contact-info-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Lane, Hollywood, CA</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@cineverse.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Support Available</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 CineVerse. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Loader -->
+    <div class="loader-wrapper" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+

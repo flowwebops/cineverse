@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing & FAQ - CineVerse</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cine<span>Verse</span></a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="series.html" class="nav-link">TV Shows</a>
+                <a href="pricing.html" class="nav-link active">Pricing & FAQ</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="Notifications"><i class="fas fa-bell"></i></button>
+                <div class="profile">
+                    <img src="https://picsum.photos/seed/movie112/800/1000" alt="User Profile" class="avatar">
+                </div>
+                <button class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-search" id="close-search"><i class="fas fa-times"></i></button>
+        <div class="search-container">
+            <input type="text" placeholder="Search for movies, TV shows..." class="search-input">
+            <button class="search-submit"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <header class="page-header pricing-bg">
+            <div class="container">
+                <h1>Membership Plans</h1>
+                <p>Choose the right plan for you. Cancel anytime.</p>
+            </div>
+        </header>
+
+        <!-- Membership Plans -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header text-center mx-auto" style="justify-content: center; max-width: 600px;">
+                    <h2 class="section-title">Flexible Pricing</h2>
+                    <p class="text-secondary" style="width: 100%; margin-top: 10px;">Select a tier that fits your entertainment needs. No hidden fees.</p>
+                </div>
+                
+                <div class="pricing-grid">
+                    <div class="pricing-card glass-panel">
+                        <h3>Basic</h3>
+                        <div class="price"><span>$</span>8.99<span>/mo</span></div>
+                        <ul class="features">
+                            <li><i class="fas fa-check"></i> Good video quality (720p)</li>
+                            <li><i class="fas fa-check"></i> Watch on 1 device</li>
+                            <li><i class="fas fa-times"></i> Downloads</li>
+                            <li><i class="fas fa-check"></i> Ad-supported</li>
+                        </ul>
+                        <button class="btn btn-outline w-100">Choose Plan</button>
+                    </div>
+                    
+                    <div class="pricing-card glass-panel popular">
+                        <div class="popular-badge">Most Popular</div>
+                        <h3>Standard</h3>
+                        <div class="price"><span>$</span>13.99<span>/mo</span></div>
+                        <ul class="features">
+                            <li><i class="fas fa-check"></i> Great video quality (1080p)</li>
+                            <li><i class="fas fa-check"></i> Watch on 2 devices</li>
+                            <li><i class="fas fa-check"></i> Unlimited downloads</li>
+                            <li><i class="fas fa-check"></i> Ad-free movies & shows</li>
+                        </ul>
+                        <button class="btn btn-primary w-100">Choose Plan</button>
+                    </div>
+                    
+                    <div class="pricing-card glass-panel">
+                        <h3>Premium</h3>
+                        <div class="price"><span>$</span>19.99<span>/mo</span></div>
+                        <ul class="features">
+                            <li><i class="fas fa-check"></i> Best video quality (4K+HDR)</li>
+                            <li><i class="fas fa-check"></i> Watch on 4 devices</li>
+                            <li><i class="fas fa-check"></i> Unlimited downloads</li>
+                            <li><i class="fas fa-check"></i> Spatial Audio</li>
+                        </ul>
+                        <button class="btn btn-outline w-100">Choose Plan</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FAQ & Testimonials -->
+        <section class="section bg-dark">
+            <div class="container dual-grid">
+                <!-- FAQ -->
+                <div class="faq-container">
+                    <h2 class="section-title mb-4">Frequently Asked Questions</h2>
+                    <div class="accordion">
+                        <div class="accordion-item">
+                            <button class="accordion-header">What is CineVerse? <i class="fas fa-chevron-down"></i></button>
+                            <div class="accordion-content">
+                                <p>CineVerse is a streaming service that offers a wide variety of award-winning TV shows, movies, anime, documentaries, and more on thousands of internet-connected devices.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">How much does CineVerse cost? <i class="fas fa-chevron-down"></i></button>
+                            <div class="accordion-content">
+                                <p>Watch CineVerse on your smartphone, tablet, Smart TV, laptop, or streaming device, all for one fixed monthly fee. Plans range from $8.99 to $19.99 a month. No extra costs, no contracts.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">Can I watch offline? <i class="fas fa-chevron-down"></i></button>
+                            <div class="accordion-content">
+                                <p>Yes! With the Standard and Premium plans, you can download your favorite shows and movies to your iOS, Android, or Windows 10 device and watch them without an internet connection.</p>
+                            </div>
+                        </div>
+                        <div class="accordion-item">
+                            <button class="accordion-header">Can I cancel anytime? <i class="fas fa-chevron-down"></i></button>
+                            <div class="accordion-content">
+                                <p>CineVerse is flexible. There are no pesky contracts and no commitments. You can easily cancel your account online in two clicks. There are no cancellation fees – start or stop your account anytime.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonials -->
+                <div class="testimonials-container">
+                    <h2 class="section-title mb-4">What Our Users Say</h2>
+                    <div class="testimonial-card glass-panel tilt-card">
+                        <div class="quote-icon"><i class="fas fa-quote-left"></i></div>
+                        <p class="review">"The best streaming platform I've ever used. The 4K HDR quality is absolutely stunning, and the UI is incredibly smooth. Highly recommend!"</p>
+                        <div class="user-info">
+                            <img src="https://picsum.photos/seed/movie212/800/1000" alt="User" class="avatar">
+                            <div>
+                                <h4>Sarah Williams</h4>
+                                <span>Canada</span>
+                                <div class="stars">
+                                    <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section class="section">
+            <div class="container">
+                <div class="contact-wrap glass-panel mx-auto" style="max-width: 800px;">
+                    <h2 class="text-center mb-4">Contact Support</h2>
+                    <form class="contact-form" onsubmit="event.preventDefault();">
+                        <input type="text" placeholder="Your Name" required>
+                        <input type="email" placeholder="Your Email" required>
+                        <select required>
+                            <option value="" disabled selected>Subject</option>
+                            <option value="support">Technical Support</option>
+                            <option value="billing">Billing Inquiry</option>
+                            <option value="general">General Question</option>
+                        </select>
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                        <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="logo mb-3">Cine<span>Verse</span></a>
+                    <p class="text-secondary mb-4">Your ultimate destination for endless entertainment. Stream movies, TV shows, and exclusive originals in stunning 4K.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="movies.html">Movies</a></li>
+                        <li><a href="series.html">TV Shows</a></li>
+                        <li><a href="pricing.html">Pricing & FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Genres</h3>
+                    <ul>
+                        <li><a href="movies.html">Action & Adventure</a></li>
+                        <li><a href="movies.html">Sci-Fi & Fantasy</a></li>
+                        <li><a href="movies.html">Comedy</a></li>
+                        <li><a href="movies.html">Documentaries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col contact-info-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Lane, Hollywood, CA</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@cineverse.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Support Available</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 CineVerse. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Loader -->
+    <div class="loader-wrapper" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>

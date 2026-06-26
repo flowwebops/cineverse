@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CineVerse - Unlimited Movies, TV Shows & Entertainment</title>
+    <meta name="description" content="Discover thousands of blockbuster movies, award-winning series, documentaries, and exclusive originals on CineVerse.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cine<span>Verse</span></a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link active">Home</a>
+                <a href="movies.html" class="nav-link">Movies</a>
+                <a href="series.html" class="nav-link">TV Shows</a>
+                <a href="pricing.html" class="nav-link">Pricing & FAQ</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="Notifications"><i class="fas fa-bell"></i></button>
+                <div class="profile">
+                    <img src="https://picsum.photos/seed/movie110/800/1000" alt="User Profile" class="avatar">
+                </div>
+                <button class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-search" id="close-search"><i class="fas fa-times"></i></button>
+        <div class="search-container">
+            <input type="text" placeholder="Search for movies, TV shows, actors..." class="search-input">
+            <button class="search-submit"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="hero-bg">
+                <img src="https://picsum.photos/seed/movie210/800/1000" alt="Cinematic Background">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="container hero-content">
+                <div class="trending-badge"><i class="fas fa-fire"></i> #1 in Movies Today</div>
+                <h1 class="hero-title">Unlimited Movies, TV Shows & Entertainment</h1>
+                
+                <div class="hero-meta">
+                    <span class="rating"><i class="fab fa-imdb"></i> 9.2</span>
+                    <span class="year">2024</span>
+                    <span class="genre-tag">Sci-Fi</span>
+                    <span class="genre-tag">Action</span>
+                    <span class="duration">2h 45m</span>
+                    <span class="quality">4K HDR</span>
+                </div>
+                
+                <p class="hero-subtitle">Discover thousands of blockbuster movies, award-winning series, documentaries, and exclusive originals.</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary"><i class="fas fa-play"></i> Watch Now</button>
+                    <button class="btn btn-secondary"><i class="fas fa-info-circle"></i> More Info</button>
+                </div>
+            </div>
+        </section>
+
+        <!-- Trending Now -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Trending Now</h2>
+                    <a href="movies.html" class="view-all">View All <i class="fas fa-chevron-right"></i></a>
+                </div>
+                
+                <div class="horizontal-scroll">
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie310/800/1000" alt="The Dark Knight" loading="lazy">
+                            <div class="card-overlay">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                                <button class="add-btn" title="Add to Watchlist"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">The Dark Knight</h3>
+                            <div class="card-meta">
+                                <span>Action</span>
+                                <span class="rating"><i class="fas fa-star"></i> 9.0</span>
+                                <span>2008</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie410/800/1000" alt="Inception" loading="lazy">
+                            <div class="card-overlay">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                                <button class="add-btn" title="Add to Watchlist"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Inception</h3>
+                            <div class="card-meta">
+                                <span>Sci-Fi</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.8</span>
+                                <span>2010</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie510/800/1000" alt="Interstellar" loading="lazy">
+                            <div class="card-overlay">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                                <button class="add-btn" title="Add to Watchlist"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Interstellar</h3>
+                            <div class="card-meta">
+                                <span>Sci-Fi</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.6</span>
+                                <span>2014</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie610/800/1000" alt="Avatar" loading="lazy">
+                            <div class="card-overlay">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                                <button class="add-btn" title="Add to Watchlist"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Avatar</h3>
+                            <div class="card-meta">
+                                <span>Fantasy</span>
+                                <span class="rating"><i class="fas fa-star"></i> 7.8</span>
+                                <span>2009</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie710/800/1000" alt="Oppenheimer" loading="lazy">
+                            <div class="card-overlay">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                                <button class="add-btn" title="Add to Watchlist"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Oppenheimer</h3>
+                            <div class="card-meta">
+                                <span>Drama</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.6</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie810/800/1000" alt="Dune" loading="lazy">
+                            <div class="card-overlay">
+                                <button class="play-btn"><i class="fas fa-play"></i></button>
+                                <button class="add-btn" title="Add to Watchlist"><i class="fas fa-plus"></i></button>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Dune</h3>
+                            <div class="card-meta">
+                                <span>Sci-Fi</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.0</span>
+                                <span>2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Popular Genres -->
+        <section class="section bg-dark">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Popular Genres</h2>
+                </div>
+                
+                <div class="genre-grid">
+                    <div class="genre-card">
+                        <img src="https://picsum.photos/seed/movie910/800/1000" alt="Action" loading="lazy">
+                        <div class="genre-overlay">
+                            <h3>Action</h3>
+                        </div>
+                    </div>
+                    <div class="genre-card">
+                        <img src="https://picsum.photos/seed/movie1010/800/1000" alt="Sci-Fi" loading="lazy">
+                        <div class="genre-overlay">
+                            <h3>Sci-Fi</h3>
+                        </div>
+                    </div>
+                    <div class="genre-card">
+                        <img src="https://picsum.photos/seed/movie1110/800/1000" alt="Horror" loading="lazy">
+                        <div class="genre-overlay">
+                            <h3>Horror</h3>
+                        </div>
+                    </div>
+                    <div class="genre-card">
+                        <img src="https://picsum.photos/seed/movie1210/800/1000" alt="Romance" loading="lazy">
+                        <div class="genre-overlay">
+                            <h3>Romance</h3>
+                        </div>
+                    </div>
+                    <div class="genre-card">
+                        <img src="https://picsum.photos/seed/movie1310/800/1000" alt="Fantasy" loading="lazy">
+                        <div class="genre-overlay">
+                            <h3>Fantasy</h3>
+                        </div>
+                    </div>
+                    <div class="genre-card">
+                        <img src="https://picsum.photos/seed/movie1410/800/1000" alt="Adventure" loading="lazy">
+                        <div class="genre-overlay">
+                            <h3>Adventure</h3>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Coming Soon -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Coming Soon</h2>
+                </div>
+                
+                <div class="coming-soon-banner">
+                    <img src="https://picsum.photos/seed/movie1510/800/1000" alt="Upcoming Blockbuster" class="cs-bg">
+                    <div class="cs-overlay"></div>
+                    <div class="cs-content">
+                        <span class="genre-tag">Sci-Fi Epic</span>
+                        <h2>GALACTIC HORIZON</h2>
+                        <p>The highly anticipated sequel arrives this winter. Prepare for a journey beyond the stars.</p>
+                        
+                        <div class="countdown" id="countdown">
+                            <div class="cd-item">
+                                <span class="cd-num" id="days">45</span>
+                                <span class="cd-text">Days</span>
+                            </div>
+                            <div class="cd-item">
+                                <span class="cd-num" id="hours">12</span>
+                                <span class="cd-text">Hours</span>
+                            </div>
+                            <div class="cd-item">
+                                <span class="cd-num" id="minutes">30</span>
+                                <span class="cd-text">Minutes</span>
+                            </div>
+                            <div class="cd-item">
+                                <span class="cd-num" id="seconds">00</span>
+                                <span class="cd-text">Seconds</span>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-primary mt-4"><i class="fas fa-bell"></i> Notify Me</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Movie Trailers -->
+        <section class="section bg-dark">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Latest Trailers</h2>
+                </div>
+                
+                <div class="trailer-gallery">
+                    <div class="trailer-card" data-trailer="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                        <div class="trailer-thumb">
+                            <img src="https://picsum.photos/seed/movie1610/800/1000" alt="Trailer 1" loading="lazy">
+                            <div class="play-icon-large"><i class="fas fa-play"></i></div>
+                            <span class="duration">02:30</span>
+                        </div>
+                        <h4>The Neon Demon</h4>
+                    </div>
+                    <div class="trailer-card" data-trailer="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                        <div class="trailer-thumb">
+                            <img src="https://picsum.photos/seed/movie1710/800/1000" alt="Trailer 2" loading="lazy">
+                            <div class="play-icon-large"><i class="fas fa-play"></i></div>
+                            <span class="duration">01:45</span>
+                        </div>
+                        <h4>Whispers in the Dark</h4>
+                    </div>
+                    <div class="trailer-card" data-trailer="https://www.youtube.com/embed/dQw4w9WgXcQ">
+                        <div class="trailer-thumb">
+                            <img src="https://picsum.photos/seed/movie1810/800/1000" alt="Trailer 3" loading="lazy">
+                            <div class="play-icon-large"><i class="fas fa-play"></i></div>
+                            <span class="duration">03:12</span>
+                        </div>
+                        <h4>Final Destination: Mars</h4>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="section">
+            <div class="container">
+                <div class="newsletter glass-panel mx-auto" style="max-width: 800px; text-align: center;">
+                    <h2>Never Miss a Blockbuster</h2>
+                    <p>Subscribe to our newsletter to get the latest updates on new releases, exclusive content, and special offers.</p>
+                    <form class="newsletter-form" onsubmit="event.preventDefault();" style="max-width: 500px; margin: 0 auto;">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="btn btn-primary">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="logo mb-3">Cine<span>Verse</span></a>
+                    <p class="text-secondary mb-4">Your ultimate destination for endless entertainment. Stream movies, TV shows, and exclusive originals in stunning 4K.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="movies.html">Movies</a></li>
+                        <li><a href="series.html">TV Shows</a></li>
+                        <li><a href="pricing.html">Pricing & FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Genres</h3>
+                    <ul>
+                        <li><a href="movies.html">Action & Adventure</a></li>
+                        <li><a href="movies.html">Sci-Fi & Fantasy</a></li>
+                        <li><a href="movies.html">Comedy</a></li>
+                        <li><a href="movies.html">Documentaries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col contact-info-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Lane, Hollywood, CA</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@cineverse.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Support Available</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 CineVerse. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Trailer Modal -->
+    <div class="modal-overlay" id="trailer-modal">
+        <div class="modal-content glass-panel">
+            <button class="close-modal" id="close-modal"><i class="fas fa-times"></i></button>
+            <div class="video-container">
+                <iframe id="trailer-iframe" src="" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Loader -->
+    <div class="loader-wrapper" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
+

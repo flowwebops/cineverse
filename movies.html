@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Movies - CineVerse</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Poppins:wght@500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">Cine<span>Verse</span></a>
+            
+            <div class="nav-menu" id="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="movies.html" class="nav-link active">Movies</a>
+                <a href="series.html" class="nav-link">TV Shows</a>
+                <a href="pricing.html" class="nav-link">Pricing & FAQ</a>
+            </div>
+            
+            <div class="nav-actions">
+                <button class="icon-btn search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+                <button class="icon-btn" aria-label="Notifications"><i class="fas fa-bell"></i></button>
+                <div class="profile">
+                    <img src="https://picsum.photos/seed/movie111/800/1000" alt="User Profile" class="avatar">
+                </div>
+                <button class="icon-btn mobile-toggle" id="mobile-toggle" aria-label="Menu"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Search Overlay -->
+    <div class="search-overlay" id="search-overlay">
+        <button class="close-search" id="close-search"><i class="fas fa-times"></i></button>
+        <div class="search-container">
+            <input type="text" placeholder="Search for movies..." class="search-input">
+            <button class="search-submit"><i class="fas fa-search"></i></button>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Page Header -->
+        <header class="page-header movies-bg">
+            <div class="container">
+                <h1>Featured Movies</h1>
+                <p>Explore our extensive collection of blockbuster hits, indie gems, and classic cinema.</p>
+            </div>
+        </header>
+
+        <!-- Featured Movies -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">All Movies</h2>
+                    <div class="filter-ui">
+                        <button class="filter-btn active">All</button>
+                        <button class="filter-btn">Action</button>
+                        <button class="filter-btn">Comedy</button>
+                        <button class="filter-btn">Drama</button>
+                        <button class="filter-btn">Sci-Fi</button>
+                    </div>
+                </div>
+                
+                <div class="movie-grid">
+                    <!-- Movie Card -->
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie211/800/1000" alt="Cyber City" loading="lazy">
+                            <div class="quality-badge">4K</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">In a dystopian future, a lone detective must track down rogue AI synthoids hiding among humans.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Cyber City</h3>
+                            <div class="card-meta">
+                                <span>Sci-Fi</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.9</span>
+                                <span>2024</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Movie Card -->
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie311/800/1000" alt="Lost in Space" loading="lazy">
+                            <div class="quality-badge">HD</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">A crew of astronauts gets stranded in deep space after a wormhole accident.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Lost in Space</h3>
+                            <div class="card-meta">
+                                <span>Adventure</span>
+                                <span class="rating"><i class="fas fa-star"></i> 7.5</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Movie Card -->
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie411/800/1000" alt="The Last Stand" loading="lazy">
+                            <div class="quality-badge">4K</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">A retired sheriff must protect his town from a notorious cartel leader on the run.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">The Last Stand</h3>
+                            <div class="card-meta">
+                                <span>Action</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.1</span>
+                                <span>2024</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Movie Card -->
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie511/800/1000" alt="Enchanted Woods" loading="lazy">
+                            <div class="quality-badge">HD</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">A group of friends discovers a magical realm hidden within a seemingly ordinary forest.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Enchanted Woods</h3>
+                            <div class="card-meta">
+                                <span>Fantasy</span>
+                                <span class="rating"><i class="fas fa-star"></i> 7.9</span>
+                                <span>2022</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie611/800/1000" alt="Oppenheimer" loading="lazy">
+                            <div class="quality-badge">4K</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">The story of the brilliant physicist who changed the course of history.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Oppenheimer</h3>
+                            <div class="card-meta">
+                                <span>Drama</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.6</span>
+                                <span>2023</span>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper featured-wrapper">
+                            <img src="https://picsum.photos/seed/movie711/800/1000" alt="Dune" loading="lazy">
+                            <div class="quality-badge">4K</div>
+                            <div class="card-overlay full-overlay">
+                                <p class="movie-desc">A young nobleman must navigate political intrigue and survival on a desert planet.</p>
+                                <div class="overlay-buttons">
+                                    <button class="btn btn-primary sm-btn"><i class="fas fa-play"></i> Watch Now</button>
+                                    <button class="icon-btn-outline"><i class="fas fa-heart"></i></button>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Dune</h3>
+                            <div class="card-meta">
+                                <span>Sci-Fi</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.0</span>
+                                <span>2021</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Top Picks (Match %) -->
+        <section class="section bg-dark">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Top Picks For You</h2>
+                </div>
+                
+                <div class="movie-grid">
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie811/800/1000" alt="Pick" loading="lazy">
+                            <div class="match-badge">98% Match</div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Silent Night</h3>
+                            <div class="card-meta">
+                                <span>Thriller</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.4</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie911/800/1000" alt="Pick" loading="lazy">
+                            <div class="match-badge">94% Match</div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">The Arrival</h3>
+                            <div class="card-meta">
+                                <span>Sci-Fi</span>
+                                <span class="rating"><i class="fas fa-star"></i> 9.1</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie1011/800/1000" alt="Pick" loading="lazy">
+                            <div class="match-badge">89% Match</div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Midnight Run</h3>
+                            <div class="card-meta">
+                                <span>Action</span>
+                                <span class="rating"><i class="fas fa-star"></i> 7.8</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="movie-card tilt-card">
+                        <div class="card-img-wrapper">
+                            <img src="https://picsum.photos/seed/movie1111/800/1000" alt="Pick" loading="lazy">
+                            <div class="match-badge">85% Match</div>
+                        </div>
+                        <div class="card-info">
+                            <h3 class="card-title">Deep Blue</h3>
+                            <div class="card-meta">
+                                <span>Documentary</span>
+                                <span class="rating"><i class="fas fa-star"></i> 8.9</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Actors -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Featured Actors</h2>
+                </div>
+                
+                <div class="actor-grid">
+                    <div class="actor-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie1211/800/1000" alt="Actor" loading="lazy">
+                        <div class="actor-info">
+                            <h4>Michael B.</h4>
+                            <p>USA</p>
+                            <span class="known-for">Known for: Action, Thriller</span>
+                        </div>
+                    </div>
+                    <div class="actor-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie1311/800/1000" alt="Actor" loading="lazy">
+                        <div class="actor-info">
+                            <h4>Sarah J.</h4>
+                            <p>UK</p>
+                            <span class="known-for">Known for: Drama, Romance</span>
+                        </div>
+                    </div>
+                    <div class="actor-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie1411/800/1000" alt="Actor" loading="lazy">
+                        <div class="actor-info">
+                            <h4>David L.</h4>
+                            <p>Australia</p>
+                            <span class="known-for">Known for: Sci-Fi, Action</span>
+                        </div>
+                    </div>
+                    <div class="actor-card tilt-card">
+                        <img src="https://picsum.photos/seed/movie1511/800/1000" alt="Actor" loading="lazy">
+                        <div class="actor-info">
+                            <h4>Emma W.</h4>
+                            <p>USA</p>
+                            <span class="known-for">Known for: Comedy, Indie</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col brand-col">
+                    <a href="index.html" class="logo mb-3">Cine<span>Verse</span></a>
+                    <p class="text-secondary mb-4">Your ultimate destination for endless entertainment. Stream movies, TV shows, and exclusive originals in stunning 4K.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="movies.html">Movies</a></li>
+                        <li><a href="series.html">TV Shows</a></li>
+                        <li><a href="pricing.html">Pricing & FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Genres</h3>
+                    <ul>
+                        <li><a href="movies.html">Action & Adventure</a></li>
+                        <li><a href="movies.html">Sci-Fi & Fantasy</a></li>
+                        <li><a href="movies.html">Comedy</a></li>
+                        <li><a href="movies.html">Documentaries</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col contact-info-col">
+                    <h3>Contact Info</h3>
+                    <ul class="contact-list">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Cinema Lane, Hollywood, CA</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> support@cineverse.com</li>
+                        <li><i class="fas fa-clock"></i> 24/7 Support Available</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 CineVerse. All rights reserved.</p>
+                <div class="footer-legal">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Preferences</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scroll to Top -->
+    <button class="scroll-top" id="scroll-top" aria-label="Scroll to top"><i class="fas fa-arrow-up"></i></button>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress-bar" id="scroll-progress"></div>
+
+    <!-- Loader -->
+    <div class="loader-wrapper" id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+</html>
